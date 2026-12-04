@@ -1,0 +1,11 @@
+{
+  "name": "smart-workflow",
+  "displayName": "Smart Workflow — Tiered Agent Orchestrator",
+  "description": "Zero-bloat multi-agent orchestration: <600B Size Gate (Tier S/M/L + Debug), scripts-before-LLM, tiered model routing, context firewall, and 4-point adversarial self-check.",
+  "version": "2.0.0",
+  "suggestedPrompts": [
+    "Classify this task with Size Gate (Tier S/M/L) and run the matching protocol",
+    "Design a Tier L wave plan with disjoint write sets and tiered model routing",
+    "Audit hotspot modules and verify contracts before running LLM reviewers"
+  ]
+}
