@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="url(#bg)" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Top pill -->
+  <rect x="60" y="42" width="350" height="30" rx="15" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+  <text x="235" y="62" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" text-anchor="middle">ZERO-BLOAT MULTI-AGENT ORCHESTRATION</text>
+
+  <!-- Title -->
+  <text x="60" y="132" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">smart-workflow</text>
+  <rect x="498" y="96" width="84" height="34" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+  <text x="540" y="119" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" text-anchor="middle">v2.0.0</text>
+
+  <!-- Subtitle -->
+  <text x="60" y="176" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="21">Stop burning 30,000 frontier-model tokens planning a 2-file edit.</text>
+
+  <!-- Accent divider -->
+  <rect x="60" y="202" width="1080" height="3" rx="1.5" fill="url(#accent)" opacity="0.85"/>
+
+  <!-- 4 metric cards -->
+  <g transform="translate(60, 226)">
+    <rect width="252" height="76" rx="10" fill="#1E293B" opacity="0.7" stroke="#334155"/>
+    <text x="20" y="30" fill="#10B981" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="800">495 bytes</text>
+    <text x="20" y="55" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14">Pre-Skill Size Gate (Tier S = 0B)</text>
+  </g>
+
+  <g transform="translate(336, 226)">
+    <rect width="252" height="76" rx="10" fill="#1E293B" opacity="0.7" stroke="#334155"/>
+    <text x="20" y="30" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="800">0 LLM tokens</text>
+    <text x="20" y="55" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14">Scripts-Before-LLM ROI Gate</text>
+  </g>
+
+  <g transform="translate(612, 226)">
+    <rect width="252" height="76" rx="10" fill="#1E293B" opacity="0.7" stroke="#334155"/>
+    <text x="20" y="30" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="800">Disjoint Writes</text>
+    <text x="20" y="55" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14">Parallel Flash + JSON Verifiers</text>
+  </g>
+
+  <g transform="translate(888, 226)">
+    <rect width="252" height="76" rx="10" fill="#1E293B" opacity="0.7" stroke="#334155"/>
+    <text x="20" y="30" fill="#F472B6" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="800">Decision Lock</text>
+    <text x="20" y="55" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14">4-Point Adversarial Self-Check</text>
+  </g>
+</svg>

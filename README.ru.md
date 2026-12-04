@@ -1,11 +1,17 @@
-# Smart Workflow
+<p align="center">
+  <img src="assets/banner.svg" alt="smart-workflow banner" width="100%" />
+</p>
 
-**[English](README.md) | [Русский](README.ru.md)**
+<p align="center">
+  <strong><a href="README.md">English</a> | <a href="README.ru.md">Русский</a> | <a href="examples/tier-l-sample-plan.md">Пример плана Tier L</a></strong>
+</p>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Trigger Tax](https://img.shields.io/badge/Always--On_Trigger-771_bytes-brightgreen)](#парадокс-оркестрации)
-[![Skill Size](https://img.shields.io/badge/SKILL.md-%3C10_KB-blue)](#архитектура)
-[![Agents](https://img.shields.io/badge/Works_With-Antigravity_%7C_Claude_Code_%7C_Cursor_%7C_Codex-purple)](#установка-в-1-команду)
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT" /></a>
+  <a href="#парадокс-оркестрации"><img src="https://img.shields.io/badge/Always--On_Trigger-771_bytes-brightgreen" alt="Trigger Tax" /></a>
+  <a href="#6-ключевых-механизмов-экономии-и-качества"><img src="https://img.shields.io/badge/SKILL.md-%3C10_KB-blue" alt="Skill Size" /></a>
+  <a href="#установка-в-1-команду"><img src="https://img.shields.io/badge/Works_With-Antigravity_%7C_Claude_Code_%7C_Cursor_%7C_Codex-purple" alt="Agents" /></a>
+</p>
 
 **Хватит сжигать по 30 000 токенов топовой модели на планирование правки в 2 файла.**
 
@@ -44,31 +50,23 @@
 
 ---
 
-## Установка в 1 команду
-
-```bash
-git clone https://github.com/AlexChemChain/smart-workflow.git
-cd smart-workflow
-```
+## Установка в 1 команду (без ручного клонирования)
 
 ### Windows (PowerShell)
 ```powershell
-# Google Antigravity (русская или английская версия)
-.\scripts\install.ps1 -Target antigravity -Lang ru
-.\scripts\install.ps1 -Target antigravity -Lang en
+# Русская версия в Google Antigravity
+$env:SW_LANG="ru"; irm https://raw.githubusercontent.com/AlexChemChain/smart-workflow/main/scripts/install-remote.ps1 | iex
 
-# Claude Code (.claude/skills + CLAUDE.md)
-.\scripts\install.ps1 -Target claude -Lang ru
-
-# Cursor / Codex / Windsurf (.agents/skills + AGENTS.md)
-.\scripts\install.ps1 -Target agents -Lang ru
+# Claude Code или Cursor / Codex (.agents)
+$env:SW_TARGET="claude"; $env:SW_LANG="ru"; irm https://raw.githubusercontent.com/AlexChemChain/smart-workflow/main/scripts/install-remote.ps1 | iex
+$env:SW_TARGET="agents"; $env:SW_LANG="ru"; irm https://raw.githubusercontent.com/AlexChemChain/smart-workflow/main/scripts/install-remote.ps1 | iex
 ```
 
 ### macOS / Linux
 ```bash
-./scripts/install.sh antigravity ru
-./scripts/install.sh claude ru
-./scripts/install.sh agents ru
+curl -fsSL https://raw.githubusercontent.com/AlexChemChain/smart-workflow/main/scripts/install-remote.sh | bash -s -- antigravity ru
+curl -fsSL https://raw.githubusercontent.com/AlexChemChain/smart-workflow/main/scripts/install-remote.sh | bash -s -- claude ru
+curl -fsSL https://raw.githubusercontent.com/AlexChemChain/smart-workflow/main/scripts/install-remote.sh | bash -s -- agents ru
 ```
 
 ---

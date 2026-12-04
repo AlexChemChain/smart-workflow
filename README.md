@@ -1,11 +1,17 @@
-# Smart Workflow
+<p align="center">
+  <img src="assets/banner.svg" alt="smart-workflow banner" width="100%" />
+</p>
 
-**[English](README.md) | [Русский](README.ru.md)**
+<p align="center">
+  <strong><a href="README.md">English</a> | <a href="README.ru.md">Русский</a> | <a href="examples/tier-l-sample-plan.md">Real Tier L Example</a></strong>
+</p>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Trigger Tax](https://img.shields.io/badge/Always--On_Trigger-495_bytes-brightgreen)](#the-orchestration-paradox)
-[![Skill Size](https://img.shields.io/badge/Core_Skill-%3C7_KB-blue)](#architecture)
-[![Agents](https://img.shields.io/badge/Works_With-Antigravity_%7C_Claude_Code_%7C_Cursor_%7C_Codex-purple)](#1-command-install)
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT" /></a>
+  <a href="#the-orchestration-paradox"><img src="https://img.shields.io/badge/Always--On_Trigger-495_bytes-brightgreen" alt="Trigger Tax" /></a>
+  <a href="#architecture"><img src="https://img.shields.io/badge/Core_Skill-%3C7_KB-blue" alt="Skill Size" /></a>
+  <a href="#1-command-install"><img src="https://img.shields.io/badge/Works_With-Antigravity_%7C_Claude_Code_%7C_Cursor_%7C_Codex-purple" alt="Agents" /></a>
+</p>
 
 **Stop burning 30,000 frontier-model tokens planning a 2-file edit.**
 
@@ -67,36 +73,32 @@ flowchart TD
 
 ## 1-Command Install
 
-Clone once and install into your preferred coding agent (`en` default, or `ru` for Russian):
+### Zero-Clone One-Liner (macOS / Linux)
+```bash
+# Google Antigravity (global plugin)
+curl -fsSL https://raw.githubusercontent.com/AlexChemChain/smart-workflow/main/scripts/install-remote.sh | bash -s -- antigravity en
 
+# Claude Code (.claude/skills + CLAUDE.md in current repo)
+curl -fsSL https://raw.githubusercontent.com/AlexChemChain/smart-workflow/main/scripts/install-remote.sh | bash -s -- claude en
+
+# Cursor / Codex / Windsurf (.agents/skills + AGENTS.md in current repo)
+curl -fsSL https://raw.githubusercontent.com/AlexChemChain/smart-workflow/main/scripts/install-remote.sh | bash -s -- agents en
+```
+
+### Zero-Clone One-Liner (Windows PowerShell)
+```powershell
+# Google Antigravity (default: en)
+irm https://raw.githubusercontent.com/AlexChemChain/smart-workflow/main/scripts/install-remote.ps1 | iex
+
+# Claude Code or Cursor/Codex (or set $env:SW_LANG="ru" for Russian)
+$env:SW_TARGET="claude"; irm https://raw.githubusercontent.com/AlexChemChain/smart-workflow/main/scripts/install-remote.ps1 | iex
+```
+
+### From Local Clone
 ```bash
 git clone https://github.com/AlexChemChain/smart-workflow.git
 cd smart-workflow
-```
-
-### macOS / Linux
-```bash
-# Google Antigravity (global plugin)
-./scripts/install.sh antigravity en
-
-# Claude Code (current project: .claude/skills + CLAUDE.md)
-./scripts/install.sh claude en
-
-# Cursor / Codex / Windsurf / AGENTS.md projects
-./scripts/install.sh agents en
-```
-
-### Windows (PowerShell)
-```powershell
-# Google Antigravity (global plugin)
-.\scripts\install.ps1 -Target antigravity -Lang en
-
-# Russian edition (Русская версия)
-.\scripts\install.ps1 -Target antigravity -Lang ru
-
-# Claude Code or Cursor/Codex (.agents)
-.\scripts\install.ps1 -Target claude -Lang en
-.\scripts\install.ps1 -Target agents -Lang en
+./scripts/install.sh antigravity en   # or: .\scripts\install.ps1 -Target antigravity -Lang en
 ```
 
 ---
